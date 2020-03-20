@@ -1,0 +1,1 @@
+Hier werden die Protokolle der Besprechungen angezeigt.
