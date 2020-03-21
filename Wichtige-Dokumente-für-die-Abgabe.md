@@ -44,7 +44,13 @@ Hier werden alle wichtigen Dokumente gesammelt die Abgegeben werden müssen. Die
 
 # Konfigurationsmanagement
 ### Anforderungen
-*
+* Festlegung wie und wo der Code Festeglegt wird
+* Definition von Versionierung und Releases 
+    * Major Release (10.0 -> 11.0)
+    * Minor Release (10.0 -> 10.1)
+* Tool Auswahl (git)
+* Benutzerleitfaden (Master Branch Tags)
+* Merge Strategien
 
 ### Datei
 
