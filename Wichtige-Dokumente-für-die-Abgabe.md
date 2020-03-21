@@ -28,7 +28,7 @@ Hier werden alle wichtigen Dokumente gesammelt die Abgegeben werden müssen. Die
 
 [Coding conventions HTML(WIP)]()
 
-[Coding conventions CSS (WIP)]()
+[Coding conventions CSS(WIP)]()
 
 [Coding conventions JS(WIP)]()
 
