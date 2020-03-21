@@ -11,37 +11,63 @@ Hier werden alle wichtigen Dokumente gesammelt die Abgegeben werden müssen. Die
 ***
 
 # Pflichtenheft
-## Anforderungen
+### Anforderungen
 *
-Link
+
+### Datei
+[Pflichtenheft](https://github.com/FreshMax9000/EssenWebsiteDoku/blob/master/Pflichtenheft.docx?raw=true)
+
+***
 
 # Architekturdokument
-## Anforderungen
+### Anforderungen
 *
-Link
+
+### Datei
+
+
+***
 
 # Codierungsrichtlinien
-## Anforderungen
+### Anforderungen
 *
-Link
+
+### Datei
+
+
+***
 
 # Konfigurationsmanagement
-## Anforderungen
+### Anforderungen
 *
-Link
+
+### Datei
+
+
+***
 
 # Planung Betreib Wartung
-## Anforderungen
+### Anforderungen
 *
-Link
+
+### Datei
+
+
+***
 
 # Dokumentation --> Benutzeranleitung
-## Anforderungen
+### Anforderungen
 *
-Link
+
+### Datei
+
+
+***
 
 # Lauffähige Anwendung
-## Anforderungen
+### Anforderungen
 *
-Link
+
+
+### Datei
 
