@@ -24,7 +24,13 @@ Hier werden alle wichtigen Dokumente gesammelt die Abgegeben werden müssen. Die
 *
 
 ### Datei
+[Coding conventions Python](https://github.com/FreshMax9000/EssenWebsiteDoku/blob/master/Entwicklungsempfehlungen%20Python3.docx?raw=true) 
 
+[Coding conventions HTML(WIP)]()
+
+[Coding conventions CSS (WIP)]()
+
+[Coding conventions JS(WIP)]()
 
 ***
 
