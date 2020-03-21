@@ -10,6 +10,7 @@ Dieses Wiki soll zweckentfremdet als Austauschplattform für Dokumente und dergl
 
 # Andere Wichtigen Infos
 Nächstes allg. Meeting Do. 26.03.2020 9 Uhr
+
 Prototyp Gruppe: Mo 23.03.2020 13 Uhr (Beginn, evtl Zustoß der Pyhton Leute)
 
 
