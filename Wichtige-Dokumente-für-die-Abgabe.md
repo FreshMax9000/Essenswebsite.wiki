@@ -1,12 +1,12 @@
 # Allgemein
 Hier werden alle wichtigen Dokumente gesammelt die Abgegeben werden müssen. Diese sind:
-* Pflichtenheft
+* Pflichtenheft -> 15-30 Seiten
 * Architekturdokument (ARC42)
-* Codierungsrichtlinien
+* Codierungsrichtlinien-> 1-2 Seiten eigenständiges Dokument
 * Konfigurationsmanagement --> Versionierung (Minor Major)
-* Planung Betrieb Wartung
-* Dokumentation --> Benutzeranleitung
-* Lauffähige Anwendung inkl. Source Code
+* Planung Betrieb Wartung -> 1-2 Seiten
+* Dokumentation --> Benutzeranleitung -> 5-10 Seiten Text + Bild(Screenshots)
+* Lauffähige Anwendung inkl. Source Code 
 
 ***
 
