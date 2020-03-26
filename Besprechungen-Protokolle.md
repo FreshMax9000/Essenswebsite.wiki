@@ -3,7 +3,7 @@ Hier werden die Protokolle der Besprechungen angezeigt.
 
 ## Protokolle
 
+* [Allgemeine Besprechungsvorlage](https://github.com/FreshMax9000/EssenWebsiteDoku/raw/master/DD.MM.YYYY_Vorlage_Besprechung.odt)
 * [Protokoll der Besprechung vom 19.03.2020](https://github.com/FreshMax9000/EssenWebsiteDoku/blob/master/19.03.2020_Besprechung_Essen.odt?raw=true)
 * [Protokoll der Besprechung vom 21.03.2020](https://github.com/FreshMax9000/EssenWebsiteDoku/blob/master/21.03.2020_Besprechung_Essen.odt?raw=true)
 * [Protokoll der Besprechung vom 26.03.2020](https://github.com/FreshMax9000/EssenWebsiteDoku/raw/master/26.03.2020_Besprechung_Essen.odt)
-* [Allgemeine Besprechungsvorlage](https://github.com/FreshMax9000/EssenWebsiteDoku/raw/master/DD.MM.YYYY_Vorlage_Besprechung.odt)
