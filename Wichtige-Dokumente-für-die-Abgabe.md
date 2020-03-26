@@ -6,6 +6,7 @@ Hier werden alle wichtigen Dokumente gesammelt die Abgegeben werden müssen. Die
 * Konfigurationsmanagement --> Versionierung (Minor Major)
 * Planung Betrieb Wartung -> 1-2 Seiten
 * Dokumentation --> Benutzeranleitung -> 5-10 Seiten Text + Bild(Screenshots)
+* Projektbeschr.
 * Lauffähige Anwendung inkl. Source Code 
 
 ***
