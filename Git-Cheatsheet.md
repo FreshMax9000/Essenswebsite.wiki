@@ -1,4 +1,6 @@
 ## Die allgemeinsten Git Befehle
+* **git clone [URL]**
+->repository lokal "klonen"
 * **git rm [Dateiname(n)]**
 ->Eine Datei aus dem aktuellen Branch löschen
 * **git status**
@@ -10,8 +12,6 @@
 
 
 ## Alles zum Branchen (hahaha)
-* **git clone [URL]**
-->repository lokal "klonen"
 * **git branch -a**
 ->alle Branches (auch remote ausgeben)
 * **git branch [Name des Branches]**
