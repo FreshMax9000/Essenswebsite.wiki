@@ -1,4 +1,4 @@
-# Die allgemeinsten Git Befehle
+## Die allgemeinsten Git Befehle
 * **git rm [Dateiname(n)]**
 ->Eine Datei aus dem aktuellen Branch löschen
 * **git status**
@@ -9,7 +9,7 @@
 ->committen
 
 
-# Alles zum Branchen (hahaha)
+## Alles zum Branchen (hahaha)
 * **git clone [URL]**
 ->repository lokal "klonen"
 * **git branch -a**
