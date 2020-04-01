@@ -3,6 +3,7 @@ Hier werden Links gesammelt die für andere Teammitglieder hilfreich sein könnt
 ## Interne Navigation
 * [Project (To Do Liste etc.)](https://github.com/FreshMax9000/Essenswebsite/projects/1)
 * [Repo mit allen Dokumenten](https://github.com/FreshMax9000/EssenWebsiteDoku)
+* [Git Cheatsheet](https://github.com/FreshMax9000/Essenswebsite/wiki/Git-Cheatsheet)
 
 ## Links 
 * [Zusammenfassung von Philipp](https://github.com/FreshMax9000/EssenWebsiteDoku/blob/master/installieren_einer_virtuellen_Entwicklungsumgebung.docx?raw=true)
