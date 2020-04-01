@@ -1,14 +1,13 @@
 # Die allgemeinsten Git Befehle
 * git rm [Dateiname(n)]
 ->Eine Datei aus dem aktuellen Branch löschen
-*git status
+* git status
 ->Aktuelle Änderungen, Ungereimtheiten etc ausgeben
-*git add [Dateiname(n)]
+* git add [Dateiname(n)]
 ->Neue Dateien in die Erfassung hinzufügen
-*git commit
+* git commit
 ->committen
 
-***
 
 # Alles zum Branchen (hahaha)
 * git clone [URL]
