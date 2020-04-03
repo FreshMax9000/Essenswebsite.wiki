@@ -8,14 +8,26 @@ Dieses Wiki soll zweckentfremdet als Austauschplattform für Dokumente und dergl
 * [Wichtige Dokumente](https://github.com/FreshMax9000/Essenswebsite/wiki/Wichtige-Dokumente-f%C3%BCr-die-Abgabe). Hier werden alle wichtigen Dokumente hinterlegt die für die Abgabe benötigt werden
 
 # Andere Wichtigen Infos
-Nächstes allg. Meeting Do. 26.03.2020 9 Uhr
+Nächstes allg. Meeting Do. 09.04.2020 9 Uhr
 
-Prototyp Gruppe: Mo 23.03.2020 13 Uhr (Beginn, evtl Zustoß der Pyhton Leute)
+# Aufteilung Entwicklung
+Mein Profil (Sandra/Doreen)
 
-Theorie Gruppe: Sonntag
+Mein Wochenplan (Sandra/Doreen)
 
+Meine Rezepte / einzelnes Rezept (Christoph/ Tobias Krämer)
 
+neues Rezept hinzufügen (Christoph/Tobias Krämer)
 
+Homepage (Sandra/Doreen)
+
+Rezept suche (Christoph/Tobias Krämer)
+
+Wochenplan generieren (Philipp/Tobias Mögle)
+
+Login:ballot_box_with_check:
+
+registrieren :ballot_box_with_check:
 
 
 
