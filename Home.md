@@ -6,6 +6,7 @@ Dieses Wiki soll zweckentfremdet als Austauschplattform für Dokumente und dergl
 * [Besprechungen Protokolle](https://github.com/FreshMax9000/Essenswebsite/wiki/Besprechungen-Protokolle). Hier werden die Protokolle der Besprechungen angezeigt.
 * [Wichtige Links](https://github.com/FreshMax9000/Essenswebsite/wiki/Links). Hier werden Links gesammelt die für andere Teammitglieder hilfreich sein könnten.
 * [Wichtige Dokumente](https://github.com/FreshMax9000/Essenswebsite/wiki/Wichtige-Dokumente-f%C3%BCr-die-Abgabe). Hier werden alle wichtigen Dokumente hinterlegt die für die Abgabe benötigt werden
+* [Repo mit allen Dokumenten](https://github.com/FreshMax9000/EssenWebsiteDoku)
 
 # Andere Wichtigen Infos
 Nächstes allg. Meeting Do. 09.04.2020 9 Uhr
