@@ -6,6 +6,6 @@ Hier werden Links gesammelt die für andere Teammitglieder hilfreich sein könnt
 * [Git Cheatsheet](https://github.com/FreshMax9000/Essenswebsite/wiki/Git-Cheatsheet)
 
 ## Links 
-* [Zusammenfassung von Philipp](https://github.com/FreshMax9000/EssenWebsiteDoku/blob/master/installieren_einer_virtuellen_Entwicklungsumgebung.docx?raw=true)
+* [Zusammenfassung anlegen des Projektes (Philipp und Sandra)](https://github.com/FreshMax9000/EssenWebsiteDoku/blob/master/installieren_einer_virtuellen_Entwicklungsumgebung.docx?raw=true)
 * [Setup Python and Django für Windows](https://www.codingforentrepreneurs.com/projects/setup-python-and-django-windows)
 * [Setup Python and Django für andere OS](https://www.codingforentrepreneurs.com/projects/try-django-2-2)
