@@ -25,6 +25,8 @@ Rezept suche (Christoph/Tobias Krämer)
 
 Wochenplan generieren (Philipp/Tobias Mögle)
 
+Datenbank (Philipp)
+
 Login:ballot_box_with_check:
 
 registrieren :ballot_box_with_check:
