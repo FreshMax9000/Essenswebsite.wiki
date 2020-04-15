@@ -34,6 +34,8 @@ Hier werden alle wichtigen Dokumente gesammelt die Abgegeben werden müssen. Die
 
 ### Datei
 [Coding conventions (Python3,JS,HTML/CSS)](https://github.com/FreshMax9000/EssenWebsiteDoku/blob/master/Codierungsrichtlinien.docx?raw=true) 
+### Guideline für Docstrings (In Englisch aus Googles Styleguide)
+[Docstrings english guideline from google](https://github.com/FreshMax9000/EssenWebsiteDoku/blob/master/Docstrings%20english%20guideline%20from%20google.odt?raw=true)
 
 ***
 
