@@ -12,26 +12,17 @@ Hier werden alle wichtigen Dokumente gesammelt die Abgegeben werden müssen. Die
 ***
 
 # Pflichtenheft
-### Anforderungen
-*
-
 ### Datei
 [Pflichtenheft](https://github.com/FreshMax9000/EssenWebsiteDoku/blob/master/Pflichtenheft.docx?raw=true)
 
 ***
 
 # Architekturdokument
-### Anforderungen
-*
-
 ### Datei
 
 ***
 
 # Codierungsrichtlinien
-### Anforderungen
-*
-
 ### Datei
 [Coding conventions (Python3,JS,HTML/CSS)](https://github.com/FreshMax9000/EssenWebsiteDoku/blob/master/Codierungsrichtlinien.docx?raw=true) 
 ### Guideline für Docstrings (In Englisch aus Googles Styleguide)
@@ -46,27 +37,17 @@ Hier werden alle wichtigen Dokumente gesammelt die Abgegeben werden müssen. Die
 ***
 
 # Planung Betreib Wartung
-### Anforderungen
-*
-
 ### Datei
 
 
 ***
 
 # Dokumentation --> Benutzeranleitung
-### Anforderungen
-*
-
 ### Datei
 
 
 ***
 
 # Lauffähige Anwendung
-### Anforderungen
-*
-
-
 ### Datei
 
