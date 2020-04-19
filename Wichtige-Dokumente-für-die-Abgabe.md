@@ -19,6 +19,16 @@ Hier werden alle wichtigen Dokumente gesammelt die Abgegeben werden müssen. Die
 
 # Architekturdokument
 ### Datei
+[Architekturdokument](https://github.com/FreshMax9000/EssenWebsiteDoku/blob/master/Arc42.docx?raw=true)
+
+Im Dokument ist alles in rot markiert was noch gemacht werden muss. Hier noch einmal eine Aufzählung:
+* Ziel der Architektur -> Tabelle ausfüllen
+* Lösungsstrategie -> Aufbau, Anbindung
+* Bausteine -> hinzufügen inkl. Blackbox, Schnittstellen
+* Laufzeitschicht -> Tabelle Szenarienbeschr.
+* Verteilungsschicht -> Infrastruktur
+* Querschnitliches Konzept 
+* Qualitätsszenarien
 
 ***
 
