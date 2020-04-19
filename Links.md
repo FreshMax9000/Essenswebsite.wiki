@@ -5,6 +5,7 @@ Hier werden Links gesammelt die für andere Teammitglieder hilfreich sein könnt
 * [Repo mit allen Dokumenten](https://github.com/FreshMax9000/EssenWebsiteDoku)
 * [Git Cheatsheet](https://github.com/FreshMax9000/Essenswebsite/wiki/Git-Cheatsheet)
 * [Konfliktlösung vor Pull-Requests](https://github.com/FreshMax9000/EssenWebsiteDoku/blob/master/Konfliktl%C3%B6sung%20beim%20Mergen.odt?raw=true)
+* [Docstrings Erklärung] (https://github.com/FreshMax9000/EssenWebsiteDoku/blob/master/Docstrings%20english%20guideline%20from%20google.odt?raw=true)
 
 ## Links 
 * [Zusammenfassung anlegen des Projektes (Philipp und Sandra)](https://github.com/FreshMax9000/EssenWebsiteDoku/blob/master/installieren_einer_virtuellen_Entwicklungsumgebung.docx?raw=true)
