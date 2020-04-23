@@ -11,3 +11,4 @@ Hier werden Links gesammelt die für andere Teammitglieder hilfreich sein könnt
 * [Zusammenfassung anlegen des Projektes (Philipp und Sandra)](https://github.com/FreshMax9000/EssenWebsiteDoku/blob/master/installieren_einer_virtuellen_Entwicklungsumgebung.docx?raw=true)
 * [Setup Python and Django für Windows](https://www.codingforentrepreneurs.com/projects/setup-python-and-django-windows)
 * [Setup Python and Django für andere OS](https://www.codingforentrepreneurs.com/projects/try-django-2-2)
+* [Jenkins Login](http://3.123.128.115:8080/job/Testing%20via%20Django-Jenkins%20Plugin/)
