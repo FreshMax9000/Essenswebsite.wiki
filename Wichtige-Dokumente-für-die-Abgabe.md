@@ -3,7 +3,7 @@ Hier werden alle wichtigen Dokumente gesammelt die Abgegeben werden müssen. Die
 * Pflichtenheft -> 15-30 Seiten
 * Architekturdokument (ARC42)
 * Codierungsrichtlinien-> 1-2 Seiten eigenständiges :ballot_box_with_check: 
-* Konfigurationsmanagement --> Versionierung (Minor Major) :ballot_box_with_check:
+* Konfigurationsmanagement --> Versionierung (Minor Major) :ballot_box_with_check: Milestones ändern
 * Planung Betrieb Wartung -> 1-2 Seiten :ballot_box_with_check:
 * Dokumentation --> Benutzeranleitung -> 5-10 Seiten Text + Bild(Screenshots)
 * Projektbeschr. :ballot_box_with_check:
