@@ -12,3 +12,4 @@ Hier werden die Protokolle der Besprechungen angezeigt.
 * [Protokoll der Besprechung vom 16.04.2020](https://github.com/FreshMax9000/EssenWebsiteDoku/blob/master/16.04.2020_Besprechung_Essen.odt?raw=true)
 * [Protokoll der Besprechung vom 23.04.2020](https://github.com/FreshMax9000/EssenWebsiteDoku/blob/master/23.04.2020%20Besprechung%20Essen.odt?raw=true)
 * [Protokoll der Besprechung vom 30.04.2020](https://github.com/FreshMax9000/EssenWebsiteDoku/blob/master/30.4.2020%20Besprechung%20Essen.odt?raw=true)
+* [Protokoll der Besprechung vom 07.05.2020](https://github.com/FreshMax9000/EssenWebsiteDoku/blob/master/07.05.2020%20Besprechung%20Essen.odt?raw=true)
