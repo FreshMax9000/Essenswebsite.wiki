@@ -1,4 +1,7 @@
 # Allgemein
+
+SQLite zu SQL ändern !!!!!
+
 Hier werden alle wichtigen Dokumente gesammelt die Abgegeben werden müssen. Diese sind:
 * Pflichtenheft -> 15-30 Seiten
 * Architekturdokument (ARC42)
